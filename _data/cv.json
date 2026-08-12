@@ -84,14 +84,14 @@
   "publications": [
     {
       "name": "PIE BRIDGE: Development and Delphi Validation of a VLA-Inspired Physical AI Web Application for Education",
-      "publisher": "Proceedings of the 34th International Conference on Computers in Education (ICCE 2026), Ōtautahi Christchurch, Aotearoa New Zealand, November 30 – December 4, 2026 — Full Paper",
+      "publisher": "Proceedings of the 34th International Conference on Computers in Education (ICCE 2026), AIED/ITS Track (Full Paper), Ōtautahi Christchurch, Aotearoa New Zealand, November 30 – December 4, 2026",
       "releaseDate": "2026-11-30",
       "website": "",
       "summary": "Hwang, J., Choi, H., Choi, M., Seong, Y., & Shin, S. A VLA-inspired educational web application bridging physical computing and physical AI education for primary students, validated through a two-round modified Delphi study with ten experts."
     },
     {
       "name": "Flow Experience in a Scaffolded 2D-to-3D Game Development Transition",
-      "publisher": "Proceedings of the 34th International Conference on Computers in Education (ICCE 2026), Ōtautahi Christchurch, Aotearoa New Zealand, November 30 – December 4, 2026 — Short Paper",
+      "publisher": "Proceedings of the 34th International Conference on Computers in Education (ICCE 2026), EGG Track (Short Paper), Ōtautahi Christchurch, Aotearoa New Zealand, November 30 – December 4, 2026",
       "releaseDate": "2026-11-30",
       "website": "",
       "summary": "Hwang, J., & Shin, S. Twenty-nine fourth graders' flow experiences were compared between 2D game development in MakeCode Arcade and a scaffolded 3D codebase extension; overall flow was significantly higher in the 3D condition."
