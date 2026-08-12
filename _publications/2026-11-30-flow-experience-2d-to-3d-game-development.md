@@ -5,11 +5,11 @@ category: conferences
 permalink: /publication/2026-flow-experience-2d-to-3d-game-development
 excerpt: 'A comparison of primary school students'' flow experiences between 2D game development and its scaffolded 3D codebase extension in MakeCode Arcade.'
 date: 2026-11-30
-venue: 'Proceedings of the 34th International Conference on Computers in Education (ICCE 2026), Christchurch, New Zealand'
+venue: 'Proceedings of the 34th International Conference on Computers in Education (ICCE 2026), Ōtautahi Christchurch, Aotearoa New Zealand, November 30 – December 4, 2026'
 slidesurl:
 paperurl:
 bibtexurl:
-citation: 'Hwang, J., &amp; Shin, S. (2026). Flow Experience in a Scaffolded 2D-to-3D Game Development Transition. In <i>Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)</i>. Asia-Pacific Society for Computers in Education.'
+citation: 'Hwang, J., &amp; Shin, S. (2026). Flow Experience in a Scaffolded 2D-to-3D Game Development Transition. In <i>Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)</i>. Ōtautahi Christchurch, Aotearoa New Zealand: Asia-Pacific Society for Computers in Education.'
 ---
 Short paper, ICCE 2026.
 
