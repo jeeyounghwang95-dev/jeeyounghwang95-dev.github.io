@@ -22,15 +22,20 @@ Research Interests
 
 Publications
 ======
-- Hwang, J., & Chun, W. (2026). The Effects of AI-Driven Reflective Journal Feedback on Elementary School Students' Social Emotional Competence. *Journal of The Korean Association of Information Education*, 30(1), 1-10.
+- Hwang, J., Choi, H., Choi, M., Seong, Y., & Shin, S. (2026). PIE BRIDGE: Development and Delphi Validation of a VLA-Inspired Physical AI Web Application for Education. In *Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)*.
+- Hwang, J., & Shin, S. (2026). Flow Experience in a Scaffolded 2D-to-3D Game Development Transition. In *Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)*.
+- Hwang, J., & Jun, W. (2026). The Effects of AI-Driven Reflective Journal Feedback on Elementary School Students' Social Emotional Competence. *Journal of The Korean Association of Information Education*, 30(1), 1-10.
 
 See the [Publications page](/publications/) for full details.
 
 Talks
 ======
-<!-- TODO: 아직 학회 발표 이력 없음. 발표가 생기면 아래처럼 _talks/ 컬렉션의 항목을 추가하고,
-     여기에는 링크 목록만 추가하거나, /talks 페이지로 안내하는 문장으로 대체 가능 -->
+- PIE BRIDGE: Development and Delphi Validation of a VLA-Inspired Physical AI Web Application for Education (2026, ICCE 2026)
+- Flow Experience in a Scaffolded 2D-to-3D Game Development Transition (2026, ICCE 2026)
+- Developing a Web-Based Robot Imitation Learning Simulator and Verifying Its Functional Fidelity (2026, SNUE AI Education Research Institute Academic Conference)
+- A Conceptual Comparison of Rule-Based Robot Programming Education and Imitation-Learning-Based Physical AI Education (2026, KAIE Fall Conference, Poster)
+- Design and Development of a Physical AI Instructional Program for Examining the Effectiveness of the PIE BRIDGE Program (2026, Elementary Education Research Institute International Conference, Poster)
+- An Analysis of Technical Requirements for VLA-Based Physical AI Hands-On Learning in One-to-One Student Device Environments (2026, KACE Summer Conference)
+- Understanding VLA Models and Their Implications for Informatics Education (2026, KAIE Summer Conference)
 
-<!--
-- TODO: 발표 제목 (연도, 학회명)
--->
+See the [Talks page](/talks/) for full details.

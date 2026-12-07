@@ -37,6 +37,7 @@ Research
 * 2026.5 - 2026.12: "CORE LAB: Informatics Teacher Research Group"
   * Funding/Commissioning Agency: Korea Foundation for the Advancement of Science and Creativity (KOFAC)
   * Role: Principal Investigator
+  * Selected as a Best (Top-tier) Research Group
   * Keywords: Physical AI education, AI literacy education
   * Description: Building a research ecosystem for AI education among informatics teachers; preparatory research for advancing from physical computing education to physical AI education.
 * 2026.6 - 2026.8: "Development of Supplementary Learning Materials for Elementary Computer Science Education"
@@ -50,10 +51,17 @@ Publications
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
+
+Presentations
+======
+  <ul>{% for post in site.talks reversed %}
+    {% include archive-single-talk-cv.html %}
+  {% endfor %}</ul>
+
 Teaching Experience
 ======
 <!-- TODO: 검토/보완 - 항목이 늘어나면 연도별로 정리하거나 _teaching/ 컬렉션의 개별 페이지로 옮길 수 있습니다 -->
+* 2026: Instructor, Seoul National University of Education Gifted Program in Informatics (Grade 8) — "Building Small Language Models (sLLM)"
 * 2025: Instructor, "Future School" In-service Group Training
 * 2024: Instructor, Seoul Education Research & Information Institute — Informatization (AI/SW) In-service Training (micro:bit Genius Kit)
 * 2024: Instructor / TF member, Gangdong-Songpa "Visiting" AI Digital Textbook (AIDT) Training
@@ -61,7 +69,7 @@ Teaching Experience
 * 2024: Instructor, Gangdong-Songpa District Office of Education "School Visit" Digital Competency Enhancement Training (Garak, Beodeul, Jungdae Elementary Schools)
 * 2024: Instructor, Korea Foundation for the Advancement of Science and Creativity (KOFAC) — 2024 Outreach School Training Support Program
 * 2024: Instructor, Seoul Software Experience Center — Physical Computing Robot Summer Camp (Ring:bit Car, Hamster Robot)
-* 2023 - present: Instructor, Jisiksaemteo (지식샘터, national teacher-lecture platform) — "Creating Picture Books with AI"
+* 2023: Instructor, Jisiksaemteo (지식샘터, national teacher-lecture platform) — "Creating Picture Books with AI"
 * 2023: Instructor, Jeonju National University of Education "Eduton" Bootcamp — "Data Analysis and Visualization with Google Colab"
 * 2023: Instructor, ATC Digital AI Webinar — "Generative AI: Into Boundless Imagination"
 * 2023: Instructor, 2023 Game Literacy Outreach Training Proposal Course
@@ -96,6 +104,7 @@ Service and leadership
 Activities
 ======
 <!-- TODO: 검토/보완 -->
+* 2026: Moderator, 2026 UNESCO AI Ethics Leaders Program (Pilot Training)
 * 2025: ACE Program International Joint Class Exchange
 * 2025: "Golden Age of Teaching" Research Teacher
 * 2025: Seoul Metropolitan Office of Education Global Citizenship Education Leading Teacher

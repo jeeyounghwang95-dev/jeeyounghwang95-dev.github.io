@@ -9,7 +9,7 @@ venue: 'Journal of The Korean Association of Information Education (정보교육
 slidesurl:
 paperurl:
 bibtexurl:
-citation: 'Hwang, J., &amp; Chun, W. (2026). AI 기반 자기성찰 일지 피드백이 초등학생의 사회정서역량에 미치는 효과 [The Effects of AI-Driven Reflective Journal Feedback on Elementary School Students'' Social Emotional Competence]. <i>Journal of The Korean Association of Information Education</i>, 30(1), 1-10.'
+citation: 'Hwang, J., &amp; Jun, W. (2026). AI 기반 자기성찰 일지 피드백이 초등학생의 사회정서역량에 미치는 효과 [The Effects of AI-Driven Reflective Journal Feedback on Elementary School Students'' Social Emotional Competence]. <i>Journal of The Korean Association of Information Education</i>, 30(1), 1-10.'
 ---
 AI 기반 자기성찰 일지 피드백이 초등학생의 사회정서역량에 미치는 효과를 살펴본 연구입니다.
 
