@@ -9,3 +9,5 @@ location: "Toronto, Canada"
 ---
 
 Accepted for presentation in a Research-in-Progress Roundtable Series session at the 2027 AERA Annual Meeting.
+
+**Authors:** Jeeyoung Hwang, Seungki Shin (corresponding author)
