@@ -30,6 +30,7 @@ See the [Publications page](/publications/) for full details.
 
 Talks
 ======
+- Show It, Don't Program It: Designing a Simulation for Understanding Physical AI Imitation Learning (2027, AERA Annual Meeting, Research-in-Progress Roundtable, Accepted)
 - PIE BRIDGE: Development and Delphi Validation of a VLA-Inspired Physical AI Web Application for Education (2026, ICCE 2026)
 - Flow Experience in a Scaffolded 2D-to-3D Game Development Transition (2026, ICCE 2026)
 - Developing a Web-Based Robot Imitation Learning Simulator and Verifying Its Functional Fidelity (2026, SNUE AI Education Research Institute Academic Conference)

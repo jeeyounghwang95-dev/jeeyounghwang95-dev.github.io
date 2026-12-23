@@ -28,6 +28,7 @@ lang: ko
 
 발표
 ======
+- Show It, Don't Program It: Designing a Simulation for Understanding Physical AI Imitation Learning (2027, AERA 연차학술대회, Research-in-Progress Roundtable, 발표 예정)
 - PIE BRIDGE: Development and Delphi Validation of a VLA-Inspired Physical AI Web Application for Education (2026, ICCE 2026)
 - Flow Experience in a Scaffolded 2D-to-3D Game Development Transition (2026, ICCE 2026)
 - 웹 기반 로봇 모방학습 시뮬레이터 개발 및 기능적 충실도 검증 (2026, 서울교대 인공지능교육연구소 교내학술대회)
